@@ -3,10 +3,9 @@ package ws;
 import java.util.Date;
 
 public class Account {
-
-    int code;
-    double balance;
-    Date createdAt;
+    private int code;
+    private double balance;
+    private Date createdAt;
 
     public Account() {
     }
